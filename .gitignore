@@ -1,0 +1,6 @@
+out/
+*.class
+.vscode/
+bin/
+.DS_Store
+Thumbs.db
